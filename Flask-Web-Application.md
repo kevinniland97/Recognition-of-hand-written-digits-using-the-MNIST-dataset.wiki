@@ -1,1 +1,2 @@
-null
+# Purpose of the web application 
+The purpose of the web application, in the overall project, is to be used to run the application and allow the user to draw a digit (0 - 9) on the canvas, which the [model](https://github.com/kevinniland97/Recognition-of-hand-written-digits-using-the-MNIST-dataset/wiki/Model) that has been trained will attempt to recognise. 
