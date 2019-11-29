@@ -1,4 +1,3 @@
-# Testing the web application
 Below, I have included testing screenshots of each of the digits (0 - 9). I have also provided a brief rundown of each digit on how easily the model can recognise each one:
 
 ## Number 0
